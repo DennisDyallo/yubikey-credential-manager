@@ -1,7 +1,7 @@
 using System.Text;
 using Spectre.Console;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed partial class DashboardApp
 {

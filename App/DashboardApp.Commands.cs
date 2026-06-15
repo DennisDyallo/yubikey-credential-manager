@@ -9,7 +9,7 @@ using Yubico.YubiKit.WebAuthn.Client;
 using Yubico.YubiKit.WebAuthn.Client.Registration;
 using Yubico.YubiKit.WebAuthn.Preferences;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed partial class DashboardApp
 {

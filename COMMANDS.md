@@ -26,7 +26,7 @@ Run hidden shell smoke diagnostics:
 
 ```sh
 dotnet run -- --smoke-shell "echo codex-ok" --expect codex-ok
-dotnet run -- --smoke-shell "pwd" --expect v2sdktest --timeout-ms 5000
+dotnet run -- --smoke-shell "pwd" --expect "$(basename "$PWD")" --timeout-ms 5000
 ```
 
 ## Global Keys

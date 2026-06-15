@@ -1,4 +1,4 @@
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed record CliOptions(bool RenderOnce, string? StartupCommand, string? SmokeShellCommand, string? ExpectText, TimeSpan Timeout)
 {

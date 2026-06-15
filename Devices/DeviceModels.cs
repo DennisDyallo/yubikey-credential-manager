@@ -1,6 +1,6 @@
 using Yubico.YubiKit.Core.Interfaces;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed record DeviceSnapshot(
     string Id,

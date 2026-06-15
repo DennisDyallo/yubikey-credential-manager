@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using System.Text;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed class PtyShell : IDisposable
 {

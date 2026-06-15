@@ -1,7 +1,7 @@
 using Yubico.YubiKit.Core;
 using Yubico.YubiKit.Core.YubiKey;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal sealed class YubiKeyInventory : IDisposable
 {

@@ -1,4 +1,4 @@
-using V2SdkTest;
+using YubiKeyCredentialManager;
 
 Console.Title = "YubiKey Universal Credential Manager";
 var options = CliOptions.Parse(args);

@@ -41,7 +41,7 @@ The manager improves the discovery lifecycle, but the app still owns the unified
 The current dependencies are preview packages:
 
 ```xml
-Yubico.YubiKit.Management 2.0.0-preview.1001
+Yubico.YubiKit.Management 2.0.0-preview.1003
 Yubico.YubiKit.Oath       2.0.0-preview.1003
 Yubico.YubiKit.Piv        2.0.0-preview.1003
 Yubico.YubiKit.WebAuthn   2.0.0-preview.1003

@@ -1,6 +1,6 @@
 using System.Collections;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal static class OathCredentialReader
 {

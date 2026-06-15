@@ -1,4 +1,4 @@
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal static class Base32Decoder
 {

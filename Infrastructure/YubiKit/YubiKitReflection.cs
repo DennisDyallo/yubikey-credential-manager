@@ -2,7 +2,7 @@ using System.Collections;
 using System.Reflection;
 using Yubico.YubiKit.Core.Interfaces;
 
-namespace V2SdkTest;
+namespace YubiKeyCredentialManager;
 
 internal static class YubiKitReflection
 {
