@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console" Version="0.57.0" />
-    <PackageReference Include="Yubico.YubiKit.Management" Version="2.0.0-preview.1001" />
+    <PackageReference Include="Yubico.YubiKit.Management" Version="2.0.0-preview.1003" />
     <PackageReference Include="Yubico.YubiKit.Oath" Version="2.0.0-preview.1003" />
     <PackageReference Include="Yubico.YubiKit.Piv" Version="2.0.0-preview.1003" />
     <PackageReference Include="Yubico.YubiKit.WebAuthn" Version="2.0.0-preview.1003" />
